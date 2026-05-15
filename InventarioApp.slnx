@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="InventarioApp.Application/InventarioApp.Application.csproj" />
+  <Project Path="InventarioApp.Domain/InventarioApp.Domain.csproj" />
+  <Project Path="InventarioApp.Infrastructure/InventarioApp.Infrastructure.csproj" />
+  <Project Path="InventarioApp.Presentation/InventarioApp.Presentation.csproj" />
+  <Project Path="InventarioApp.Tests/InventarioApp.Tests.csproj" />
+</Solution>
