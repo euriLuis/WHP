@@ -30,6 +30,12 @@ files/                         Documentos originales del plan del MVP
 - .NET SDK 10 instalado.
 - Visual Studio 2022 o superior recomendado para abrir la solucion.
 
+## Licencia
+
+Este proyecto es publico para visualizacion, revision y evaluacion, pero no es software open source. Esta publicado bajo una licencia propietaria source-available con todos los derechos de comercializacion y distribucion reservados.
+
+No se permite usar, copiar, modificar, distribuir, revender, publicar binarios, sublicenciar ni incorporar este codigo en otros productos sin permiso escrito del titular. Ver [LICENSE](LICENSE).
+
 ## Comandos
 
 Restaurar dependencias:
